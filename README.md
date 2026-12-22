@@ -61,3 +61,7 @@ The repository includes simple Python/Java helpers where appropriate, plus the a
 ## Lab note
 
 Run Nmap only against systems/networks you are authorized to test. For Wireshark and NS-2, use the lab environment and instructor-provided setup.
+
+## Project and viva walkthrough
+
+For a plain-language overview of the experiment groups, run workflow, core networking ideas, interview/viva questions and safe lab practices, see [docs/PROJECT_AND_VIVA_GUIDE.md](docs/PROJECT_AND_VIVA_GUIDE.md).
